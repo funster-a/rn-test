@@ -1,0 +1,17 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/fonts/Geologica-Bold.ttf",
+      "sha1": "87d0b634fbd1595540ca5ec6f7acd18738e4b91c"
+    },
+    {
+      "path": "assets/fonts/Geologica-Regular.ttf",
+      "sha1": "ab9b9e5cb7a8eca098cb72aa5498cecce2ae6c30"
+    },
+    {
+      "path": "assets/fonts/Geologica-SemiBold.ttf",
+      "sha1": "feadf5c9c6b6350d3920a675de3ab8e1887f741c"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "common": {
+    "continue": "Continue",
+    "next": "Next",
+    "back": "Back",
+    "save_draft": "Save draft",
+    "finish": "Finish",
+    "edit": "Edit",
+    "logout": "Log out",
+    "loading": "Loading..."
+  },
+  "phone": {
+    "title": "TRANSLINE\nPERSONAL ACCOUNT",
+    "subtitle": "Enter your phone number to receive an SMS verification code",
+    "placeholder": "+7 (000) 000-00-00",
+    "send_code": "Send code"
+  },
+  "role": {
+    "title": "REGISTRATION",
+    "subtitle": "Choose your role",
+    "customer_title": "As a customer",
+    "customer_desc": "Post orders and find carriers",
+    "carrier_title": "As a carrier",
+    "carrier_desc": "Accept orders and earn"
+  },
+  "otp": {
+    "title": "Phone number verification",
+    "subtitle": "Enter the code from SMS sent to {{phone}}",
+    "resend_timer": "Resend code in {{time}}",
+    "resend": "Resend code",
+    "error": "Code is invalid or expired"
+  },
+  "registration": {
+    "title": "USER DATA",
+    "subtitle": "Fill in your personal information",
+    "personal_section": "Personal data",
+    "id_section": "Identity document",
+    "driver_section": "Driver's license data",
+    "full_name": "Full name",
+    "birth_date": "Date of birth",
+    "citizenship": "Citizenship",
+    "phone": "Phone",
+    "iin": "IIN",
+    "id_series": "Identity document series/number",
+    "id_issue_date": "Issue date",
+    "id_issued_by": "Issued by",
+    "driver_license": "Driver's license number",
+    "driver_category": "Category",
+    "driver_issue_date": "License issue date",
+    "select_date": "Select date",
+    "select_citizenship": "Select citizenship",
+    "select_category": "Select category"
+  },
+  "validation": {
+    "required": "This field is required",
+    "phone_invalid": "Enter a valid phone number",
+    "iin_invalid": "Invalid IIN",
+    "iin_length": "IIN must contain 12 digits",
+    "age_min": "Age must be at least 18 years",
+    "age_max": "Age must be less than 65 years",
+    "date_future": "Date cannot be in the future"
+  },
+  "profile": {
+    "title": "PROFILE",
+    "personal": "Personal data",
+    "documents": "Documents",
+    "driver_docs": "Driver's license",
+    "role_customer": "Customer",
+    "role_carrier": "Carrier",
+    "not_specified": "Not specified"
+  },
+  "citizenship": {
+    "search": "Search...",
+    "options": {
+      "KZ": "Kazakhstan",
+      "RU": "Russia",
+      "KG": "Kyrgyzstan",
+      "UZ": "Uzbekistan",
+      "OTHER": "Other"
+    }
+  },
+  "home": {
+    "active_orders": "Active Orders",
+    "status_searching": "Searching carrier",
+    "status_completed": "Completed",
+    "promo_discount": "10% Discount",
+    "promo_discount_desc": "On your first order",
+    "promo_cashback": "2% CASHBACK",
+    "promo_cashback_desc": "From every order",
+    "actions": {
+      "orders": "Orders",
+      "users": "Users",
+      "company": "My Company",
+      "insurance": "Insurance",
+      "credit": "Credit",
+      "monitoring": "Monitoring"
+    },
+    "soon": "Soon"
+    },
+  "tabs": {
+    "home": "Home",
+    "orders": "Orders",
+    "create": "Create Order",
+    "notifications": "Notifications",
+    "profile": "Profile"
+  }
+}

@@ -1,0 +1,15 @@
+export const Colors = {
+  background: '#F5F5F5',
+  inputBackground: '#FFFFFF',
+  primary200: '#9DE8F7',
+  primary500: '#05C0E6',
+  error: '#FF3B30',
+  textPrimary: '#1A1A1A',
+  textSecondary: '#8A8A8E',
+  borderDefault: '#E0E0E0',
+  borderFocused: '#05C0E6',
+  cardBackground: '#FFFFFF',
+  cardSelectedBackground: '#E8FAFD',
+  white: '#FFFFFF',
+  black: '#000000',
+};
